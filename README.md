@@ -2,6 +2,22 @@
 
 Bienvenue ! Cette ressource s'adresse à toutes les personnes qui souhaitent se former au **marketing digital**.
 
+## Ce projet vous aide à…
+
+> *"Tu m'aides à faire quoi du coup ?"*
+
+Bonne question ! Concrètement, ce projet vous aide à :
+
+- 🎯 **Comprendre** les bases et les grands domaines du marketing digital.
+- 🗺️ **Vous orienter** parmi les nombreuses formations et certifications disponibles.
+- 📚 **Trouver des ressources gratuites et fiables** pour démarrer ou approfondir vos compétences.
+- 🚀 **Construire un plan d'action personnel** pour progresser étape par étape.
+- 🤝 **Rejoindre une communauté** de personnes qui partagent les mêmes objectifs de formation.
+
+En résumé : si vous ne savez pas par où commencer en marketing digital, ce guide est fait pour vous !
+
+---
+
 ## Qu'est-ce que le marketing digital ?
 
 Le marketing digital (ou marketing numérique) regroupe l'ensemble des techniques et stratégies de communication et de promotion utilisées sur les canaux numériques : réseaux sociaux, moteurs de recherche, email, sites web, etc.
